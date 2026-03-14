@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "X Following Tab Only",
+  "version": "1.0.0",
+  "description": "Hide the For You tab on x.com and keep Following selected.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
